@@ -37,3 +37,25 @@ git rm -r --cached node_modules: used t remove node_modules if we add and commit
 
 3. 
 
+mkdir client , mkdir server
+
+4. 
+
+git add .
+
+git commit -m "reInitialize project structure"
+
+5. 
+
+git branch -M main
+
+git remote add origin YOUR_REPO_URL
+
+git push -u origin main
+
+6. 
+
+Backend Initialization
+
+
+
